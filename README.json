@@ -115,7 +115,7 @@
                 "open_issues": 237,
                 "owner": "mijorus",
                 "repo": "gearlever",
-                "stars": 2435,
+                "stars": 2441,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:34:18.332Z"
@@ -136,7 +136,7 @@
                 "open_issues": 136,
                 "owner": "probonopd",
                 "repo": "go-appimage",
-                "stars": 1195,
+                "stars": 1196,
                 "topics": [
                   "appimage",
                   "go",
@@ -159,7 +159,7 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-06-16T15:16:24Z",
-                "open_issues": 5,
+                "open_issues": 6,
                 "owner": "linuxmint",
                 "repo": "xapp-thumbnailers",
                 "stars": 57,
@@ -436,11 +436,11 @@
                 "id": 40418146,
                 "language": "C",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-26T19:39:58Z",
+                "last_commit": "2026-11-28T19:15:46Z",
                 "open_issues": 527,
                 "owner": "netblue30",
                 "repo": "firejail",
-                "stars": 7754,
+                "stars": 7756,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:34:18.332Z"
@@ -707,7 +707,7 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-06-16T15:16:24Z",
-                "open_issues": 5,
+                "open_issues": 6,
                 "owner": "linuxmint",
                 "repo": "xapp-thumbnailers",
                 "stars": 57,
@@ -744,7 +744,7 @@
                 "open_issues": 241,
                 "owner": "AppImage",
                 "repo": "AppImageKit",
-                "stars": 9474,
+                "stars": 9476,
                 "topics": [
                   "appimage",
                   "applications",
@@ -932,7 +932,7 @@
                 "open_issues": 136,
                 "owner": "probonopd",
                 "repo": "go-appimage",
-                "stars": 1195,
+                "stars": 1196,
                 "topics": [
                   "appimage",
                   "go",
@@ -1142,11 +1142,11 @@
                 "id": 35998691,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T17:59:57Z",
-                "open_issues": 37,
+                "last_commit": "2026-11-28T20:22:03Z",
+                "open_issues": 38,
                 "owner": "electron-userland",
                 "repo": "electron-builder",
-                "stars": 14729,
+                "stars": 14730,
                 "topics": [
                   "appx",
                   "auto-update",
@@ -2142,7 +2142,7 @@
                 "open_issues": 30,
                 "owner": "AppImage",
                 "repo": "AppImageSpec",
-                "stars": 95,
+                "stars": 96,
                 "topics": [
                   "appimage",
                   "appimage-format"
@@ -2173,7 +2173,7 @@
                 "open_issues": 241,
                 "owner": "AppImage",
                 "repo": "AppImageKit",
-                "stars": 9474,
+                "stars": 9476,
                 "topics": [
                   "appimage",
                   "applications",
@@ -2235,7 +2235,7 @@
                 "open_issues": 241,
                 "owner": "AppImage",
                 "repo": "AppImageKit",
-                "stars": 9474,
+                "stars": 9476,
                 "topics": [
                   "appimage",
                   "applications",
@@ -2285,7 +2285,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T21:34:37.452Z",
+    "last_updated": "2026-11-28T20:29:41.852Z",
     "original_repository_info": {
       "archived": false,
       "description": "Lovingly crafted AppImage tools and resources ",
