@@ -94,7 +94,7 @@
                 "open_issues": 208,
                 "owner": "TheAssassin",
                 "repo": "AppImageLauncher",
-                "stars": 8494,
+                "stars": 8495,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:34:18.332Z"
@@ -115,7 +115,7 @@
                 "open_issues": 237,
                 "owner": "mijorus",
                 "repo": "gearlever",
-                "stars": 2441,
+                "stars": 2443,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:34:18.332Z"
@@ -136,7 +136,7 @@
                 "open_issues": 136,
                 "owner": "probonopd",
                 "repo": "go-appimage",
-                "stars": 1196,
+                "stars": 1197,
                 "topics": [
                   "appimage",
                   "go",
@@ -159,7 +159,7 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-06-16T15:16:24Z",
-                "open_issues": 6,
+                "open_issues": 7,
                 "owner": "linuxmint",
                 "repo": "xapp-thumbnailers",
                 "stars": 57,
@@ -440,7 +440,7 @@
                 "open_issues": 527,
                 "owner": "netblue30",
                 "repo": "firejail",
-                "stars": 7756,
+                "stars": 7757,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:34:18.332Z"
@@ -526,7 +526,7 @@
                 "open_issues": 50,
                 "owner": "srevinsaju",
                 "repo": "zap",
-                "stars": 608,
+                "stars": 609,
                 "topics": [
                   "appimage",
                   "cli",
@@ -554,7 +554,7 @@
                 "id": 399999569,
                 "language": "Shell",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-22T07:39:08Z",
+                "last_commit": "2026-11-29T08:10:14Z",
                 "open_issues": 0,
                 "owner": "ivan-hc",
                 "repo": "AppMan",
@@ -707,7 +707,7 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-06-16T15:16:24Z",
-                "open_issues": 6,
+                "open_issues": 7,
                 "owner": "linuxmint",
                 "repo": "xapp-thumbnailers",
                 "stars": 57,
@@ -744,7 +744,7 @@
                 "open_issues": 241,
                 "owner": "AppImage",
                 "repo": "AppImageKit",
-                "stars": 9476,
+                "stars": 9478,
                 "topics": [
                   "appimage",
                   "applications",
@@ -932,7 +932,7 @@
                 "open_issues": 136,
                 "owner": "probonopd",
                 "repo": "go-appimage",
-                "stars": 1196,
+                "stars": 1197,
                 "topics": [
                   "appimage",
                   "go",
@@ -1142,8 +1142,8 @@
                 "id": 35998691,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T20:22:03Z",
-                "open_issues": 38,
+                "last_commit": "2026-11-29T16:30:00Z",
+                "open_issues": 40,
                 "owner": "electron-userland",
                 "repo": "electron-builder",
                 "stars": 14730,
@@ -1516,7 +1516,7 @@
                 "language": "Shell",
                 "license": "MIT",
                 "last_commit": "2025-07-21T11:28:59Z",
-                "open_issues": 184,
+                "open_issues": 185,
                 "owner": "AppImageCommunity",
                 "repo": "pkg2appimage",
                 "stars": 795,
@@ -2173,7 +2173,7 @@
                 "open_issues": 241,
                 "owner": "AppImage",
                 "repo": "AppImageKit",
-                "stars": 9476,
+                "stars": 9478,
                 "topics": [
                   "appimage",
                   "applications",
@@ -2201,7 +2201,7 @@
                 "open_issues": 0,
                 "owner": "Phantop",
                 "repo": "appdwarf",
-                "stars": 33,
+                "stars": 32,
                 "topics": [
                   "appimage",
                   "dwarfs",
@@ -2235,7 +2235,7 @@
                 "open_issues": 241,
                 "owner": "AppImage",
                 "repo": "AppImageKit",
-                "stars": 9476,
+                "stars": 9478,
                 "topics": [
                   "appimage",
                   "applications",
@@ -2285,7 +2285,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T20:29:41.852Z",
+    "last_updated": "2026-11-29T20:49:14.307Z",
     "original_repository_info": {
       "archived": false,
       "description": "Lovingly crafted AppImage tools and resources ",
@@ -2297,7 +2297,7 @@
       "open_issues": 7,
       "owner": "AppImageCommunity",
       "repo": "awesome-appimage",
-      "stars": 619,
+      "stars": 620,
       "topics": [
         "appimage",
         "awesome",
